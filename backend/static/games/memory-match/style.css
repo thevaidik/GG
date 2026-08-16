@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #100b20;
+  color: #ff007f;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  user-select: none;
+}
+#game-container {
+  text-align: center;
+}
+#grid {
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  gap: 16px;
+  margin-top: 24px;
+  justify-content: center;
+}
+.card {
+  width: 80px;
+  height: 80px;
+  background: #25123d;
+  border: 2px solid #ff007f;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  cursor: pointer;
+}

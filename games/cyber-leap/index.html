@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Cyber Leap — GameGram Mini-Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- UI Overlay Layer -->
+    <div id="ui-layer">
+      <!-- Top Score / Combo Bar -->
+      <header id="top-bar">
+        <div id="score-container">
+          <span class="hud-label">SCORE</span>
+          <div id="score-display">0</div>
+        </div>
+        <div id="combo-badge" class="combo-badge hidden">
+          <span id="combo-multiplier">2X</span>
+          <span class="combo-label">COMBO</span>
+        </div>
+      </header>
+
+      <!-- Start Screen -->
+      <section id="start-screen" class="overlay-screen">
+        <div class="glow-logo">
+          <h1 class="glow-title">CYBER LEAP</h1>
+          <div class="neon-line"></div>
+        </div>
+        <p class="subtitle">TAP TO JUMP &bull; DOUBLE TAP TO DOUBLE JUMP</p>
+        
+        <div class="instructions-card">
+          <div class="instruction-item">
+            <span class="badge-orb"></span>
+            <span>Collect Photon Orbs for Multipliers</span>
+          </div>
+          <div class="instruction-item">
+            <span class="badge-spike"></span>
+            <span>Avoid Red EMP Spike Barriers</span>
+          </div>
+        </div>
+
+        <button id="start-btn" class="glow-btn">PLAY NOW</button>
+      </section>
+
+      <!-- Pause Screen -->
+      <section id="pause-screen" class="overlay-screen hidden">
+        <h2 class="glow-title-secondary">SYSTEM PAUSED</h2>
+        <div class="pause-stats">
+          <div class="stat-item">
+            <span class="stat-label">CURRENT SCORE</span>
+            <strong id="pause-score" class="stat-value">0</strong>
+          </div>
+        </div>
+        <button id="resume-btn" class="glow-btn">RESUME</button>
+      </section>
+
+      <!-- Game Over Screen -->
+      <section id="gameover-screen" class="overlay-screen hidden">
+        <h2 class="gameover-title">GRID BREACH</h2>
+        <p class="gameover-subtitle">CONNECTION TERMINATED</p>
+        
+        <div class="score-summary-card">
+          <div class="stat-row highlight">
+            <span>FINAL SCORE</span>
+            <strong id="final-score">0</strong>
+          </div>
+          <div class="stat-row">
+            <span>ORBS COLLECTED</span>
+            <strong id="final-orbs">0</strong>
+          </div>
+          <div class="stat-row">
+            <span>MAX COMBO</span>
+            <strong id="final-combo">1x</strong>
+          </div>
+          <div class="stat-row best">
+            <span>PERSONAL BEST</span>
+            <strong id="best-score">0</strong>
+          </div>
+        </div>
+
+        <button id="restart-btn" class="glow-btn">REBOOT SYSTEM</button>
+      </section>
+    </div>
+  </div>
+
+  <!-- Script Pipeline -->
+  <script src="bridge.js"></script>
+  <script src="audio.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

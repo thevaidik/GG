@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Pong</title>
+    <style>
+        body { margin: 0; padding: 0; background: #000; overflow: hidden; display: flex; justify-content: center; align-items: center; height: 100vh; }
+        canvas { background: #111; box-shadow: 0 0 20px #0ff; }
+        #score-display { position: absolute; top: 20px; font-family: monospace; font-size: 24px; color: #0ff; text-shadow: 0 0 10px #0ff; }
+    </style>
+</head>
+<body>
+    <div id="score-display">Score: 0</div>
+    <canvas id="gameCanvas"></canvas>
+    <script src="bridge.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
